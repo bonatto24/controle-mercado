@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle de Mercado</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🛒 Controle de Mercado</h1>
+  <nav id="abas">
+    <button data-aba="painel">Painel</button>
+    <button data-aba="lancar">Lançar compra</button>
+    <button data-aba="compras">Compras</button>
+    <button data-aba="produtos">Produtos</button>
+    <button data-aba="lista">Lista de compras</button>
+    <button data-aba="padronizar">Padronização</button>
+  </nav>
+</header>
+
+<main>
+  <!-- PAINEL -->
+  <section id="painel">
+    <div class="filtros">
+      <label>Ciclo <select id="pCiclo"></select></label>
+      <label>Orçamento por ciclo (R$) <input id="pOrcamento" inputmode="decimal" size="9"></label>
+    </div>
+    <div class="cartoes" id="pCartoes"></div>
+    <div class="grade">
+      <div class="quadro largo"><h2>Gasto por ciclo</h2><div id="gCiclos"></div></div>
+      <div class="quadro"><h2>Por categoria no ciclo</h2><div id="gCategorias"></div></div>
+      <div class="quadro"><h2>Por mercado no ciclo</h2><div id="gMercados"></div></div>
+      <div class="quadro largo"><h2>Categoria × ciclo (R$)</h2><div class="rolagem" id="pTabela"></div></div>
+    </div>
+  </section>
+
+  <!-- LANÇAR -->
+  <section id="lancar">
+    <div class="quadro">
+      <h2>Lançar compra</h2>
+      <p class="dica">Escolha o mercado e a data uma vez e vá adicionando os itens. <b>Cada item é gravado na hora.</b></p>
+      <form id="fLancar" autocomplete="off">
+        <div class="linha">
+          <label>Mercado <input name="mercado" list="dlMercados" required></label>
+          <label>Data <input name="data" type="date" required></label>
+        </div>
+        <div class="linha">
+          <label class="cresce">Produto <input name="nome" list="dlProdutos" placeholder="Digite como estiver na nota" required></label>
+        </div>
+        <div id="lReconhecido" class="reconhecido"></div>
+        <div class="linha">
+          <label>Marca / tipo <input name="marca" size="14"></label>
+          <label>Tamanho <input name="tamanho" size="8" placeholder="ex.: 395 g"></label>
+          <label>Quantidade <input name="qtd" inputmode="decimal" size="7" value="1" required></label>
+          <label>Unidade <select name="unidade"><option value="un">un</option><option value="kg">kg</option><option value="L">L</option></select></label>
+          <label>Valor total (R$) <input name="valor" inputmode="decimal" size="9" required></label>
+          <button class="principal" type="submit">Adicionar item</button>
+        </div>
+        <div id="lUnitario" class="dica"></div>
+      </form>
+    </div>
+    <div class="quadro">
+      <h2>Itens desta data e mercado <span id="lTotal" class="total"></span></h2>
+      <div class="rolagem" id="lItens"></div>
+    </div>
+  </section>
+
+  <!-- COMPRAS -->
+  <section id="compras">
+    <div class="filtros">
+      <label>Buscar <input id="cBusca" type="search" placeholder="produto, marca..."></label>
+      <label>Ciclo <select id="cCiclo"></select></label>
+      <label>Mercado <select id="cMercado"></select></label>
+      <label>Categoria <select id="cCategoria"></select></label>
+      <a class="botao" href="/api/exportar.csv">Exportar para Excel (CSV)</a>
+    </div>
+    <div class="quadro"><p id="cResumo" class="total"></p><div class="rolagem" id="cTabela"></div></div>
+  </section>
+
+  <!-- PRODUTOS -->
+  <section id="produtos">
+    <div class="filtros">
+      <label>Buscar <input id="prBusca" type="search" placeholder="nome ou nome antigo"></label>
+      <label>Categoria <select id="prCategoria"></select></label>
+      <button class="principal" id="prNovo">+ Incluir produto</button>
+    </div>
+    <div class="quadro"><p id="prResumo" class="dica"></p><div class="rolagem" id="prTabela"></div></div>
+  </section>
+
+  <!-- LISTA -->
+  <section id="lista">
+    <div class="filtros">
+      <label>Baseada no ciclo <select id="liCiclo"></select></label>
+      <label>Adicionar produto <input id="liAdd" list="dlProdutos" placeholder="nome do produto"></label>
+      <button id="liTodos">Marcar todos</button>
+      <button id="liNenhum">Desmarcar todos</button>
+      <button id="liLimpar">Zerar estoque e ajustes</button>
+      <button class="principal" id="liImprimir">Imprimir lista</button>
+    </div>
+    <div class="cartoes" id="liCartoes"></div>
+    <div class="quadro">
+      <p class="dica">O preço é o menor já pago (histórico), não é cotação atual. Confira embalagem e marca na hora.</p>
+      <div class="rolagem" id="liTabela"></div>
+    </div>
+    <div id="liImpressao"></div>
+  </section>
+
+  <!-- PADRONIZAÇÃO -->
+  <section id="padronizar">
+    <div class="quadro"><h2>Confirme o que eu supus</h2>
+      <p class="dica">Ao organizar a planilha, estas junções dependeram de interpretação.</p><div id="paSupos"></div></div>
+    <div class="quadro"><h2>Parecidos que talvez sejam o mesmo</h2><div id="paParecidos"></div></div>
+    <div class="quadro"><h2>De → para</h2>
+      <p class="dica">Todos os nomes já usados e o produto padronizado correspondente.</p>
+      <label>Buscar <input id="paBusca" type="search"></label>
+      <div class="rolagem" id="paTabela"></div></div>
+  </section>
+</main>
+
+<dialog id="modal"><form method="dialog" id="fModal" novalidate></form></dialog>
+<div id="aviso" role="status"></div>
+<div id="balao"></div>
+<datalist id="dlProdutos"></datalist>
+<datalist id="dlMercados"></datalist>
+<datalist id="dlCategorias"></datalist>
+<script src="app.js"></script>
+</body>
+</html>

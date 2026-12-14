@@ -1,0 +1,2 @@
+# mantém as quebras de linha do Windows no .bat
+*.bat -text

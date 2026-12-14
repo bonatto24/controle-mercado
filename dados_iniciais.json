@@ -1,0 +1,8424 @@
+{
+ "produtos": [
+  {
+   "nome": "Alface",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Alho",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Alho triturado",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Almôndega",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Amaciante",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Arroz branco",
+   "categoria": "Grãos"
+  },
+  {
+   "nome": "Aveia em flocos",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Açúcar cristal",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Açúcar refinado",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Bacon",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Bala",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Banana",
+   "categoria": "Fruta"
+  },
+  {
+   "nome": "Banana caturra",
+   "categoria": "Fruta"
+  },
+  {
+   "nome": "Banana prata",
+   "categoria": "Fruta"
+  },
+  {
+   "nome": "Batata branca",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Batata palha",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Bombom",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Café",
+   "categoria": "Café"
+  },
+  {
+   "nome": "Caldo",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Capeletti",
+   "categoria": "Massa"
+  },
+  {
+   "nome": "Carne moída",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Casca de pinus (orquídea)",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Cebola",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Cenoura",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Cereal",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Chiclete",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Chocolate",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Coca-Cola",
+   "categoria": "Bebida"
+  },
+  {
+   "nome": "Coca-Cola Zero",
+   "categoria": "Bebida"
+  },
+  {
+   "nome": "Cogumelo",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Condicionador",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Costela bovina",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Couve",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Coxa e sobrecoxa de frango",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Coxinha de frango",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Cream cheese",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Creme de leite",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Desinfetante",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Desodorante masculino",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Detergente",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Doce de leite",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Escova de dentes",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Esponja de carro",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Esponja de louça",
+   "categoria": "Cozinha"
+  },
+  {
+   "nome": "Essência de baunilha",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Farinha de trigo",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Feijão",
+   "categoria": "Grãos"
+  },
+  {
+   "nome": "Feijão preto",
+   "categoria": "Grãos"
+  },
+  {
+   "nome": "Fermento",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Fertilizante",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Filtro de café",
+   "categoria": "Cozinha"
+  },
+  {
+   "nome": "Filé de frango",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Garrafa térmica",
+   "categoria": "Desconhecido"
+  },
+  {
+   "nome": "Geleia de morango",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Grostoli",
+   "categoria": "Padaria"
+  },
+  {
+   "nome": "Guardanapo",
+   "categoria": "Cozinha"
+  },
+  {
+   "nome": "Inseticida (refil)",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Iogurte",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Kinder Bueno",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Laranja",
+   "categoria": "Fruta"
+  },
+  {
+   "nome": "Lava-roupas",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Lava-roupas em pó",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Leite",
+   "categoria": "Leite"
+  },
+  {
+   "nome": "Leite condensado",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Leite desnatado",
+   "categoria": "Leite"
+  },
+  {
+   "nome": "Leite integral",
+   "categoria": "Leite"
+  },
+  {
+   "nome": "Limpador perfumado",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Lâmina de barbear",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Mamão",
+   "categoria": "Fruta"
+  },
+  {
+   "nome": "Margarina",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Massa de tomate",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Massa espaguete",
+   "categoria": "Massa"
+  },
+  {
+   "nome": "Merengue",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Milho verde",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Miojo",
+   "categoria": "Massa"
+  },
+  {
+   "nome": "Molho de tomate",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Molho tarê",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Moranga",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Mortadela",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Nata",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Nesquik",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Noz-moscada",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Ossobuco",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Ovos",
+   "categoria": "Ovos"
+  },
+  {
+   "nome": "Paleta bovina",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Palha de aço",
+   "categoria": "Cozinha"
+  },
+  {
+   "nome": "Papel alumínio",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Papel higiênico",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Pasta de dente",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Patinho (bife)",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Peito de peru",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Pilha",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Pipoca",
+   "categoria": "Grãos"
+  },
+  {
+   "nome": "Presunto",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Pão de forma integral",
+   "categoria": "Pão"
+  },
+  {
+   "nome": "Pão francês (cacetinho)",
+   "categoria": "Pão"
+  },
+  {
+   "nome": "Queijo mussarela",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Queijo parmesão",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Queijo ralado",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Raffaello",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Ração de cachorro",
+   "categoria": "Cachorra"
+  },
+  {
+   "nome": "Refrigerante Sprite",
+   "categoria": "Bebida"
+  },
+  {
+   "nome": "Repolho",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Requeijão",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Risole de frango",
+   "categoria": "Padaria"
+  },
+  {
+   "nome": "Risole de queijo",
+   "categoria": "Padaria"
+  },
+  {
+   "nome": "Sabonete líquido",
+   "categoria": "Banheiro"
+  },
+  {
+   "nome": "Sagu",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Sal moído",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Salame",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Salsichão",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Sobrecoxa de frango",
+   "categoria": "Carne"
+  },
+  {
+   "nome": "Sorvete",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Suco em pó",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Tapioca",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Tempero verde",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Terra turfa",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Tira-manchas",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Tomate",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Tomate italiano",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Tomate longa vida",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Tomate paulista",
+   "categoria": "Legume"
+  },
+  {
+   "nome": "Torta Marta Rocha",
+   "categoria": "Doce"
+  },
+  {
+   "nome": "Tortéi",
+   "categoria": "Massa"
+  },
+  {
+   "nome": "Vela de 7 dias",
+   "categoria": "Outro"
+  },
+  {
+   "nome": "Vinagre de maçã",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Vinagre de álcool",
+   "categoria": "Laticínios"
+  },
+  {
+   "nome": "Água com gás",
+   "categoria": "Bebida"
+  },
+  {
+   "nome": "Água mineral",
+   "categoria": "Bebida"
+  },
+  {
+   "nome": "Água sanitária",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Água sem gás",
+   "categoria": "Bebida"
+  },
+  {
+   "nome": "Álcool líquido",
+   "categoria": "Limpeza"
+  },
+  {
+   "nome": "Óleo de soja",
+   "categoria": "Laticínios"
+  }
+ ],
+ "apelidos": [
+  {
+   "nome": "PAPEL HIGIENICO",
+   "produto": "Papel higiênico",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PASTA DE DENTE",
+   "produto": "Pasta de dente",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "GILETTE",
+   "produto": "Lâmina de barbear",
+   "marca": "Gillette",
+   "tamanho": ""
+  },
+  {
+   "nome": "ESCOVA",
+   "produto": "Escova de dentes",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COCA COLA",
+   "produto": "Coca-Cola",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA COM GAS CRYSTAL (1,99 CADA)",
+   "produto": "Água com gás",
+   "marca": "Crystal",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA S/ GAS (6,49 CADA)",
+   "produto": "Água sem gás",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA S/ GAS (6,29 CADA)",
+   "produto": "Água sem gás",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA COM GAS PEDRA (1,19 CADA)",
+   "produto": "Água com gás",
+   "marca": "Da Pedra",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA S/ GAS",
+   "produto": "Água sem gás",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COCA COLA ZERO",
+   "produto": "Coca-Cola Zero",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE SANTA CLARA (4,99 CADA)",
+   "produto": "Leite",
+   "marca": "Santa Clara",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA MINERAL (0,75 CADA)",
+   "produto": "Água mineral",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COCA COLA 2L ZERO",
+   "produto": "Coca-Cola Zero",
+   "marca": "",
+   "tamanho": "2 L"
+  },
+  {
+   "nome": "RAÇÃO MUSA",
+   "produto": "Ração de cachorro",
+   "marca": "Musa",
+   "tamanho": ""
+  },
+  {
+   "nome": "CAFE BOM JESUS",
+   "produto": "Café",
+   "marca": "Bom Jesus",
+   "tamanho": ""
+  },
+  {
+   "nome": "FILTRO CAFE",
+   "produto": "Filtro de café",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PALETA BOVINA (44,90 O KG)",
+   "produto": "Paleta bovina",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SALSICHAO BORRUSIA (29,49 O KG)",
+   "produto": "Salsichão",
+   "marca": "Borússia",
+   "tamanho": ""
+  },
+  {
+   "nome": "COSTELA BOVINA (34,90 O KG)",
+   "produto": "Costela bovina",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALMONDEGA",
+   "produto": "Almôndega",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PEITO DE FRANGO",
+   "produto": "Filé de frango",
+   "marca": "Peito",
+   "tamanho": ""
+  },
+  {
+   "nome": "FILE DE FRANGO",
+   "produto": "Filé de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CARNE MOIDA (59,90 O KG)",
+   "produto": "Carne moída",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SALSICHAO BORRUSIA (24,90 O KG)",
+   "produto": "Salsichão",
+   "marca": "Borússia",
+   "tamanho": ""
+  },
+  {
+   "nome": "COXA E SOBRECOXA (14,99 CADA)",
+   "produto": "Coxa e sobrecoxa de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COXINHA FRANGO REFOGADA (63,90 O KG)",
+   "produto": "Coxinha de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OSSOBUCO (38,80 O KG)",
+   "produto": "Ossobuco",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COXA E SOBRECOXA",
+   "produto": "Coxa e sobrecoxa de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CARNE MOIDA (55,90 O KG)",
+   "produto": "Carne moída",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BIFE DE PATINHO (55,90 O KG)",
+   "produto": "Patinho (bife)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BACON MINI (53,90 O KG)",
+   "produto": "Bacon",
+   "marca": "Mini",
+   "tamanho": ""
+  },
+  {
+   "nome": "BIFE DE PATINHO (54,90 O KG)",
+   "produto": "Patinho (bife)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SOBRECOXA DE FRANGO",
+   "produto": "Sobrecoxa de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "GUARDANAPO",
+   "produto": "Guardanapo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CAIXA BOMBOM RAFFAELO 90G",
+   "produto": "Raffaello",
+   "marca": "Caixa",
+   "tamanho": "90 g"
+  },
+  {
+   "nome": "SAGU",
+   "produto": "Sagu",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BOMBOM LACTA",
+   "produto": "Bombom",
+   "marca": "Lacta",
+   "tamanho": ""
+  },
+  {
+   "nome": "CEREAL",
+   "produto": "Cereal",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "KINDER BUENO",
+   "produto": "Kinder Bueno",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TORTA MARTA ROCHA (66,90 O KG)",
+   "produto": "Torta Marta Rocha",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BOMBOM NESTLE",
+   "produto": "Bombom",
+   "marca": "Nestlé",
+   "tamanho": ""
+  },
+  {
+   "nome": "BANANA CATURA",
+   "produto": "Banana caturra",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BANANA PRADA",
+   "produto": "Banana prata",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MAMAO",
+   "produto": "Mamão",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FEIJAO",
+   "produto": "Feijão",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FEIJAO 1KG",
+   "produto": "Feijão",
+   "marca": "",
+   "tamanho": "1 kg"
+  },
+  {
+   "nome": "PIPOCA",
+   "produto": "Pipoca",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA PALHA TUTTI 140G",
+   "produto": "Batata palha",
+   "marca": "Tutti",
+   "tamanho": "140 g"
+  },
+  {
+   "nome": "BATATA PALHA TUTTI 100G",
+   "produto": "Batata palha",
+   "marca": "Tutti",
+   "tamanho": "100 g"
+  },
+  {
+   "nome": "QUEIJO MUSSARELA FATIADO (56,90 O KG)",
+   "produto": "Queijo mussarela",
+   "marca": "Fatiado",
+   "tamanho": ""
+  },
+  {
+   "nome": "OLEO",
+   "produto": "Óleo de soja",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OVOS BAMPI",
+   "produto": "Ovos",
+   "marca": "Bampi",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO MUSSARELA RALADO",
+   "produto": "Queijo ralado",
+   "marca": "Mussarela",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO RALADO",
+   "produto": "Queijo ralado",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OVOS BRANCO",
+   "produto": "Ovos",
+   "marca": "Brancos",
+   "tamanho": ""
+  },
+  {
+   "nome": "NATA",
+   "produto": "Nata",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PEITO DE PERU",
+   "produto": "Peito de peru",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SALAME",
+   "produto": "Salame",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ARROZ TIO JOAO",
+   "produto": "Arroz branco",
+   "marca": "Tio João",
+   "tamanho": ""
+  },
+  {
+   "nome": "TAPIOCA",
+   "produto": "Tapioca",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO MUSSARELA (59 O KG)",
+   "produto": "Queijo mussarela",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE CONDENSADO",
+   "produto": "Leite condensado",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FARINHA DE TRIGO",
+   "produto": "Farinha de trigo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO MUSSARELA",
+   "produto": "Queijo mussarela",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CREME DE LEITE",
+   "produto": "Creme de leite",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "DOCE DE LEITE",
+   "produto": "Doce de leite",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FERMENTO ROYAL",
+   "produto": "Fermento",
+   "marca": "Royal",
+   "tamanho": ""
+  },
+  {
+   "nome": "REQUEIJAO",
+   "produto": "Requeijão",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA PALHA",
+   "produto": "Batata palha",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "NATA (200G)",
+   "produto": "Nata",
+   "marca": "",
+   "tamanho": "200 g"
+  },
+  {
+   "nome": "SAL MOIDO (1KG)",
+   "produto": "Sal moído",
+   "marca": "",
+   "tamanho": "1 kg"
+  },
+  {
+   "nome": "TOMATE ITALIANO (10,99 O KG)",
+   "produto": "Tomate italiano",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TEMPERO VERDE",
+   "produto": "Tempero verde",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALFACE",
+   "produto": "Alface",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA BRANCA (4,49 O KG)",
+   "produto": "Batata branca",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CEBOLA (6,99 O KG)",
+   "produto": "Cebola",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALHO (29,99 O KG)",
+   "produto": "Alho",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TOMATE LONGA VIDA",
+   "produto": "Tomate longa vida",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA BRANCA (4,99 O KG)",
+   "produto": "Batata branca",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CEBOLA (7,59 O KG)",
+   "produto": "Cebola",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TOMATE SALADETTE",
+   "produto": "Tomate italiano",
+   "marca": "Saladete",
+   "tamanho": ""
+  },
+  {
+   "nome": "COGUMELO",
+   "produto": "Cogumelo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CEBOLA",
+   "produto": "Cebola",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CENORA",
+   "produto": "Cenoura",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE LONGA VIDA",
+   "produto": "Leite",
+   "marca": "Longa vida",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE PIRACANJUBA (1,98 CADA)",
+   "produto": "Leite",
+   "marca": "Piracanjuba",
+   "tamanho": ""
+  },
+  {
+   "nome": "AMACIANTE GIRANDO SOL",
+   "produto": "Amaciante",
+   "marca": "Girando Sol",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA SANITARIA QBOA (6,99 CADA)",
+   "produto": "Água sanitária",
+   "marca": "Qboa",
+   "tamanho": ""
+  },
+  {
+   "nome": "LAVA ROUPA SPLENDO 2L",
+   "produto": "Lava-roupas",
+   "marca": "Splendo",
+   "tamanho": "2 L"
+  },
+  {
+   "nome": "AMACIANTE SPLENDO 1L",
+   "produto": "Amaciante",
+   "marca": "Splendo",
+   "tamanho": "1 L"
+  },
+  {
+   "nome": "DESINFETANTE PINHO SOL",
+   "produto": "Desinfetante",
+   "marca": "Pinho Sol",
+   "tamanho": ""
+  },
+  {
+   "nome": "DETERGENTE GRANDE",
+   "produto": "Detergente",
+   "marca": "Grande",
+   "tamanho": ""
+  },
+  {
+   "nome": "LAVA ROUPA PÓ SPLENDO 2.4KG",
+   "produto": "Lava-roupas em pó",
+   "marca": "Splendo",
+   "tamanho": "2,4 kg"
+  },
+  {
+   "nome": "CAPELETTI",
+   "produto": "Capeletti",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MASSA ESPAGUETE",
+   "produto": "Massa espaguete",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OVOS BRANCOS",
+   "produto": "Ovos",
+   "marca": "Brancos",
+   "tamanho": ""
+  },
+  {
+   "nome": "RISOLE DE QUEIJO",
+   "produto": "Risole de queijo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PAO FRANCES",
+   "produto": "Pão francês (cacetinho)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PAO CACETINHO (16,90 O KG)",
+   "produto": "Pão francês (cacetinho)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PAO CACETINHO (11,90 O KG)",
+   "produto": "Pão francês (cacetinho)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PAO CACETINHO",
+   "produto": "Pão francês (cacetinho)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CONDICIONADOR ELSEVE (400ML)",
+   "produto": "Condicionador",
+   "marca": "Elseve",
+   "tamanho": "400 ml"
+  },
+  {
+   "nome": "AGUA MINERAL C/ GAS",
+   "produto": "Água com gás",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COCA COLA S/ ACUCAR (200ML)",
+   "produto": "Coca-Cola Zero",
+   "marca": "",
+   "tamanho": "200 ml"
+  },
+  {
+   "nome": "CARNE MOIDA",
+   "produto": "Carne moída",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CARNE MOIDA (39,98KG)",
+   "produto": "Carne moída",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SOBRECOXA",
+   "produto": "Sobrecoxa de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BIFE PATINHO PEDACO",
+   "produto": "Patinho (bife)",
+   "marca": "Pedaço",
+   "tamanho": ""
+  },
+  {
+   "nome": "BOMBRIL",
+   "produto": "Palha de aço",
+   "marca": "Bombril",
+   "tamanho": ""
+  },
+  {
+   "nome": "ESPONJA",
+   "produto": "Esponja de louça",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BANANA",
+   "produto": "Banana",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BANANA PRATA",
+   "produto": "Banana prata",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ARROZ",
+   "produto": "Arroz branco",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO MUSSARELA (45,90KG)",
+   "produto": "Queijo mussarela",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CALDO QUINOR",
+   "produto": "Caldo",
+   "marca": "Quinor",
+   "tamanho": ""
+  },
+  {
+   "nome": "MOLHO DE TOMATE",
+   "produto": "Molho de tomate",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "REQUEIJÃO",
+   "produto": "Requeijão",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MORTADELA",
+   "produto": "Mortadela",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO MUSSARELA (53,90KG)",
+   "produto": "Queijo mussarela",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "NOZ NOSCADA",
+   "produto": "Noz-moscada",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FERMENTO",
+   "produto": "Fermento",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CENOURA",
+   "produto": "Cenoura",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MILHO",
+   "produto": "Milho verde",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALHO (29,90KG)",
+   "produto": "Alho",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "REPOLHO",
+   "produto": "Repolho",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MORANGA",
+   "produto": "Moranga",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE",
+   "produto": "Leite",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE SANTA CLARA",
+   "produto": "Leite",
+   "marca": "Santa Clara",
+   "tamanho": ""
+  },
+  {
+   "nome": "LAVA ROUPA GIRANDO SOL",
+   "produto": "Lava-roupas",
+   "marca": "Girando Sol",
+   "tamanho": ""
+  },
+  {
+   "nome": "MASSA ESPAGUETE (400G)",
+   "produto": "Massa espaguete",
+   "marca": "",
+   "tamanho": "400 g"
+  },
+  {
+   "nome": "GROSTOLI",
+   "produto": "Grostoli",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RAFFAELO",
+   "produto": "Raffaello",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RISOLI QUEIJO",
+   "produto": "Risole de queijo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RISOLI FRANGO",
+   "produto": "Risole de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CHOCOLATE",
+   "produto": "Chocolate",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RAÇÃO CACHORRO MONELO",
+   "produto": "Ração de cachorro",
+   "marca": "Monelo",
+   "tamanho": ""
+  },
+  {
+   "nome": "AVEIA DE FLOCOS",
+   "produto": "Aveia em flocos",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FILE DE FRANGO SADIA",
+   "produto": "Filé de frango",
+   "marca": "Sadia",
+   "tamanho": ""
+  },
+  {
+   "nome": "SALCHICHAO BORUSSIA",
+   "produto": "Salsichão",
+   "marca": "Borússia",
+   "tamanho": ""
+  },
+  {
+   "nome": "BACON SANTA CLARA",
+   "produto": "Bacon",
+   "marca": "Santa Clara",
+   "tamanho": ""
+  },
+  {
+   "nome": "PALETA BOVINA",
+   "produto": "Paleta bovina",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OVOS AVIMOR",
+   "produto": "Ovos",
+   "marca": "Avimor",
+   "tamanho": ""
+  },
+  {
+   "nome": "ARROZ BRANCO REI ARTHUR",
+   "produto": "Arroz branco",
+   "marca": "Rei Arthur",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA SANITARIA YPE",
+   "produto": "Água sanitária",
+   "marca": "Ypê",
+   "tamanho": ""
+  },
+  {
+   "nome": "DETERGENTE YPE",
+   "produto": "Detergente",
+   "marca": "Ypê",
+   "tamanho": ""
+  },
+  {
+   "nome": "LAVA ROUPA AQUAFAST",
+   "produto": "Lava-roupas",
+   "marca": "Aquafast",
+   "tamanho": ""
+  },
+  {
+   "nome": "AMACIANTE AQUAFAST",
+   "produto": "Amaciante",
+   "marca": "Aquafast",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALCOOL LIQUIDO",
+   "produto": "Álcool líquido",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LIMPADOR AQUAFAST PERFUM",
+   "produto": "Limpador perfumado",
+   "marca": "Aquafast",
+   "tamanho": ""
+  },
+  {
+   "nome": "TOMATE PAULISTA",
+   "produto": "Tomate paulista",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA INGLESA BRANCA",
+   "produto": "Batata branca",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CREME DE LEITE TIROL",
+   "produto": "Creme de leite",
+   "marca": "Tirol",
+   "tamanho": ""
+  },
+  {
+   "nome": "DESINFETANTE YPE",
+   "produto": "Desinfetante",
+   "marca": "Ypê",
+   "tamanho": ""
+  },
+  {
+   "nome": "PIPOCA YOKI",
+   "produto": "Pipoca",
+   "marca": "Yoki",
+   "tamanho": ""
+  },
+  {
+   "nome": "FEIJAO PRETO",
+   "produto": "Feijão preto",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "VINAGRE ALCOOL",
+   "produto": "Vinagre de álcool",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MASSA ESPAGUETE (500G)",
+   "produto": "Massa espaguete",
+   "marca": "",
+   "tamanho": "500 g"
+  },
+  {
+   "nome": "PASTA DENTAL COLGATE 220G",
+   "produto": "Pasta de dente",
+   "marca": "Colgate",
+   "tamanho": "220 g"
+  },
+  {
+   "nome": "LEITE CONDENSADO ITALAC (395G)",
+   "produto": "Leite condensado",
+   "marca": "Italac",
+   "tamanho": "395 g"
+  },
+  {
+   "nome": "GILETTE NAY",
+   "produto": "Lâmina de barbear",
+   "marca": "Gillette (Nay)",
+   "tamanho": ""
+  },
+  {
+   "nome": "MUMU",
+   "produto": "Doce de leite",
+   "marca": "Mumu",
+   "tamanho": ""
+  },
+  {
+   "nome": "OLEO SOJA COAMO",
+   "produto": "Óleo de soja",
+   "marca": "Coamo",
+   "tamanho": ""
+  },
+  {
+   "nome": "VINAGRE ROSANI MAÇA",
+   "produto": "Vinagre de maçã",
+   "marca": "Rosani",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALHO NOBRE TRITURADO",
+   "produto": "Alho triturado",
+   "marca": "Nobre",
+   "tamanho": ""
+  },
+  {
+   "nome": "NATA SANTA CLARA",
+   "produto": "Nata",
+   "marca": "Santa Clara",
+   "tamanho": ""
+  },
+  {
+   "nome": "MOLHO DE TOMATE GRANDE",
+   "produto": "Molho de tomate",
+   "marca": "Grande",
+   "tamanho": ""
+  },
+  {
+   "nome": "DESODORANTE MASCULINO",
+   "produto": "Desodorante masculino",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SABONETE LIQUIDO",
+   "produto": "Sabonete líquido",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "FILTRO DE CAFÉ",
+   "produto": "Filtro de café",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "INSET MAT INSET REFIL",
+   "produto": "Inseticida (refil)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "REFRI SPRITE LATA",
+   "produto": "Refrigerante Sprite",
+   "marca": "Lata",
+   "tamanho": "300 ml"
+  },
+  {
+   "nome": "FERTILIZANTE",
+   "produto": "Fertilizante",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CASCA PINUS ORQUIDEA",
+   "produto": "Casca de pinus (orquídea)",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BOMBOM LACTA BRANCO",
+   "produto": "Bombom",
+   "marca": "Lacta branco",
+   "tamanho": ""
+  },
+  {
+   "nome": "TERRA TURFA GARDEN",
+   "produto": "Terra turfa",
+   "marca": "Garden",
+   "tamanho": ""
+  },
+  {
+   "nome": "OVO NATUROVOS",
+   "produto": "Ovos",
+   "marca": "Naturovos",
+   "tamanho": ""
+  },
+  {
+   "nome": "LARANJA",
+   "produto": "Laranja",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO PARMESSAO RALADO (100G)",
+   "produto": "Queijo parmesão",
+   "marca": "Ralado",
+   "tamanho": "100 g"
+  },
+  {
+   "nome": "COCA COLA 2L",
+   "produto": "Coca-Cola",
+   "marca": "",
+   "tamanho": "2 L"
+  },
+  {
+   "nome": "TORTEI",
+   "produto": "Tortéi",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MASSA DE TOMATE",
+   "produto": "Massa de tomate",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RACAO CACHORRO",
+   "produto": "Ração de cachorro",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CAIXA BOMBOM",
+   "produto": "Bombom",
+   "marca": "Caixa",
+   "tamanho": ""
+  },
+  {
+   "nome": "RISSOLE QUEIJO",
+   "produto": "Risole de queijo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RISSOLE FRANGO",
+   "produto": "Risole de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SUCO MARACUJA PÓ",
+   "produto": "Suco em pó",
+   "marca": "Maracujá",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA PALHA (100G)",
+   "produto": "Batata palha",
+   "marca": "",
+   "tamanho": "100 g"
+  },
+  {
+   "nome": "BATATA PALHA (140G)",
+   "produto": "Batata palha",
+   "marca": "",
+   "tamanho": "140 g"
+  },
+  {
+   "nome": "ESSENCIA BAUNILHA",
+   "produto": "Essência de baunilha",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "REQUEIJAO (400G)",
+   "produto": "Requeijão",
+   "marca": "",
+   "tamanho": "400 g"
+  },
+  {
+   "nome": "FILE DE PEITO",
+   "produto": "Filé de frango",
+   "marca": "Peito",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE DESNATADO",
+   "produto": "Leite desnatado",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "AGUA COM GAS",
+   "produto": "Água com gás",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COCA COLA (200ML)",
+   "produto": "Coca-Cola",
+   "marca": "",
+   "tamanho": "200 ml"
+  },
+  {
+   "nome": "TOMATE",
+   "produto": "Tomate",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MARGARINA QUALY",
+   "produto": "Margarina",
+   "marca": "Qualy",
+   "tamanho": ""
+  },
+  {
+   "nome": "ACUCAR CRYSTAL",
+   "produto": "Açúcar cristal",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALHO TRITURADO",
+   "produto": "Alho triturado",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CAFE",
+   "produto": "Café",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE INTEGRAL",
+   "produto": "Leite integral",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ARROZ BRANCO",
+   "produto": "Arroz branco",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LAVA ROUPAS",
+   "produto": "Lava-roupas",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "AMACIANTE",
+   "produto": "Amaciante",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OVOS",
+   "produto": "Ovos",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE CONDESADO (395G)",
+   "produto": "Leite condensado",
+   "marca": "",
+   "tamanho": "395 g"
+  },
+  {
+   "nome": "FARINHA",
+   "produto": "Farinha de trigo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PAPEL ALUMINIO",
+   "produto": "Papel alumínio",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "IOGURTE",
+   "produto": "Iogurte",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TIRA MANCHAS",
+   "produto": "Tira-manchas",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ESPONJA CARRO",
+   "produto": "Esponja de carro",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "RAÇÃO",
+   "produto": "Ração de cachorro",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "VELA DE 7 DIAS",
+   "produto": "Vela de 7 dias",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ESCOVA DENTAL",
+   "produto": "Escova de dentes",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BALA HALLS",
+   "produto": "Bala",
+   "marca": "Halls",
+   "tamanho": ""
+  },
+  {
+   "nome": "FILTRO DE PAPEL",
+   "produto": "Filtro de café",
+   "marca": "Papel",
+   "tamanho": ""
+  },
+  {
+   "nome": "PILHA DURACELL",
+   "produto": "Pilha",
+   "marca": "Duracell",
+   "tamanho": ""
+  },
+  {
+   "nome": "NESQUIK",
+   "produto": "Nesquik",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TRIDENT",
+   "produto": "Chiclete",
+   "marca": "Trident",
+   "tamanho": ""
+  },
+  {
+   "nome": "MOLHO TARE",
+   "produto": "Molho tarê",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CREAM CHESSE",
+   "produto": "Cream cheese",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "COUVE VERDE",
+   "produto": "Couve",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "QUEIJO PARMESSAO",
+   "produto": "Queijo parmesão",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "GELEIA DE MORANGO",
+   "produto": "Geleia de morango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MERENGUE",
+   "produto": "Merengue",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "CONDICIONADOR ELSEVE",
+   "produto": "Condicionador",
+   "marca": "Elseve",
+   "tamanho": ""
+  },
+  {
+   "nome": "SORVETE DE MORANGO",
+   "produto": "Sorvete",
+   "marca": "Morango",
+   "tamanho": ""
+  },
+  {
+   "nome": "COCA COLA S/ AÇUCAR",
+   "produto": "Coca-Cola Zero",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "OLEO DE SOJA",
+   "produto": "Óleo de soja",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "AÇUCAR REFINADO",
+   "produto": "Açúcar refinado",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "BATATA BRANCA",
+   "produto": "Batata branca",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "GARRAFA TERMICA",
+   "produto": "Garrafa térmica",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "SOBRECOXA FRANGO",
+   "produto": "Sobrecoxa de frango",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "LEITE DALIA",
+   "produto": "Leite",
+   "marca": "Dália",
+   "tamanho": ""
+  },
+  {
+   "nome": "MILHO VERDE",
+   "produto": "Milho verde",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "TOMATE ITALIANO",
+   "produto": "Tomate italiano",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "VELA 7 DIAS",
+   "produto": "Vela de 7 dias",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ALHO",
+   "produto": "Alho",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "MIOJO",
+   "produto": "Miojo",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PAO INTEGRAL FORMA",
+   "produto": "Pão de forma integral",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "PRESUNTO",
+   "produto": "Presunto",
+   "marca": "",
+   "tamanho": ""
+  },
+  {
+   "nome": "ACUCAR REFINADO",
+   "produto": "Açúcar refinado",
+   "marca": "",
+   "tamanho": ""
+  }
+ ],
+ "compras": [
+  {
+   "produto": "Papel higiênico",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 30.0,
+   "unidade": "un",
+   "valor": 4990,
+   "nome_original": "PAPEL HIGIENICO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "30",
+   "obs": ""
+  },
+  {
+   "produto": "Pasta de dente",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "PASTA DE DENTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pasta de dente",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 800,
+   "nome_original": "PASTA DE DENTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Lâmina de barbear",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1599,
+   "nome_original": "GILETTE",
+   "marca": "Gillette",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Escova de dentes",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 4.0,
+   "unidade": "un",
+   "valor": 3599,
+   "nome_original": "ESCOVA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "4",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 1089,
+   "nome_original": "COCA COLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2L",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 6.0,
+   "unidade": "un",
+   "valor": 1194,
+   "nome_original": "AGUA COM GAS CRYSTAL (1,99 CADA)",
+   "marca": "Crystal",
+   "tamanho": "",
+   "qtd_original": "6",
+   "obs": ""
+  },
+  {
+   "produto": "Água sem gás",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 4.0,
+   "unidade": "un",
+   "valor": 2596,
+   "nome_original": "AGUA S/ GAS (6,49 CADA)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "4",
+   "obs": ""
+  },
+  {
+   "produto": "Água sem gás",
+   "mercado": "Zaffari",
+   "data": "2026-07-29",
+   "qtd": 4.0,
+   "unidade": "un",
+   "valor": 2516,
+   "nome_original": "AGUA S/ GAS (6,29 CADA)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "4",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 1428,
+   "nome_original": "AGUA COM GAS PEDRA (1,19 CADA)",
+   "marca": "Da Pedra",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Água sem gás",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 4.0,
+   "unidade": "un",
+   "valor": 2712,
+   "nome_original": "AGUA S/ GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "4",
+   "obs": ""
+  },
+  {
+   "produto": "Água sem gás",
+   "mercado": "Itália",
+   "data": "2026-07-22",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1580,
+   "nome_original": "AGUA S/ GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola Zero",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 1089,
+   "nome_original": "COCA COLA ZERO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2L",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 5988,
+   "nome_original": "LEITE SANTA CLARA (4,99 CADA)",
+   "marca": "Santa Clara",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Água mineral",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 900,
+   "nome_original": "AGUA MINERAL (0,75 CADA)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola Zero",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 4.0,
+   "unidade": "L",
+   "valor": 2198,
+   "nome_original": "COCA COLA 2L ZERO",
+   "marca": "",
+   "tamanho": "2 L",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2198,
+   "nome_original": "RAÇÃO MUSA",
+   "marca": "Musa",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Zaffari",
+   "data": "2026-07-27",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2498,
+   "nome_original": "RAÇÃO MUSA",
+   "marca": "Musa",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Café",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2090,
+   "nome_original": "CAFE BOM JESUS",
+   "marca": "Bom Jesus",
+   "tamanho": "500 g",
+   "qtd_original": "0,500KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filtro de café",
+   "mercado": "Andreazza",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 799,
+   "nome_original": "FILTRO CAFE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Paleta bovina",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.758,
+   "unidade": "kg",
+   "valor": 7893,
+   "nome_original": "PALETA BOVINA (44,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1.758KG",
+   "obs": ""
+  },
+  {
+   "produto": "Salsichão",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.706,
+   "unidade": "kg",
+   "valor": 2081,
+   "nome_original": "SALSICHAO BORRUSIA (29,49 O KG)",
+   "marca": "Borússia",
+   "tamanho": "",
+   "qtd_original": "0.706KG",
+   "obs": ""
+  },
+  {
+   "produto": "Costela bovina",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.778,
+   "unidade": "kg",
+   "valor": 2715,
+   "nome_original": "COSTELA BOVINA (34,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0.778KG",
+   "obs": ""
+  },
+  {
+   "produto": "Almôndega",
+   "mercado": "Itália",
+   "data": "2026-08-15",
+   "qtd": 2.0,
+   "unidade": "kg",
+   "valor": 4351,
+   "nome_original": "ALMONDEGA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2KG",
+   "obs": ""
+  },
+  {
+   "produto": "Almôndega",
+   "mercado": "Itália",
+   "data": "2026-07-24",
+   "qtd": 2.0,
+   "unidade": "kg",
+   "valor": 4682,
+   "nome_original": "ALMONDEGA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Itália",
+   "data": "2026-07-24",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 1302,
+   "nome_original": "PEITO DE FRANGO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "0,500KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 2.8,
+   "unidade": "kg",
+   "valor": 4796,
+   "nome_original": "FILE DE FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,800KG",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 0.91,
+   "unidade": "kg",
+   "valor": 5451,
+   "nome_original": "CARNE MOIDA (59,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,910KG",
+   "obs": ""
+  },
+  {
+   "produto": "Salsichão",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 0.696,
+   "unidade": "kg",
+   "valor": 1733,
+   "nome_original": "SALSICHAO BORRUSIA (24,90 O KG)",
+   "marca": "Borússia",
+   "tamanho": "",
+   "qtd_original": "0,696KG",
+   "obs": ""
+  },
+  {
+   "produto": "Coxa e sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 2.1,
+   "unidade": "kg",
+   "valor": 4497,
+   "nome_original": "COXA E SOBRECOXA (14,99 CADA)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,100KG",
+   "obs": ""
+  },
+  {
+   "produto": "Coxinha de frango",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 0.364,
+   "unidade": "kg",
+   "valor": 2326,
+   "nome_original": "COXINHA FRANGO REFOGADA (63,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,364KG",
+   "obs": ""
+  },
+  {
+   "produto": "Ossobuco",
+   "mercado": "Zaffari",
+   "data": "2026-07-27",
+   "qtd": 0.342,
+   "unidade": "kg",
+   "valor": 1327,
+   "nome_original": "OSSOBUCO (38,80 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,342KG",
+   "obs": ""
+  },
+  {
+   "produto": "Coxa e sobrecoxa de frango",
+   "mercado": "Zaffari",
+   "data": "2026-07-27",
+   "qtd": 0.7,
+   "unidade": "kg",
+   "valor": 2396,
+   "nome_original": "COXA E SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,700KG",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.018,
+   "unidade": "kg",
+   "valor": 5690,
+   "nome_original": "CARNE MOIDA (55,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,018Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Patinho (bife)",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.05,
+   "unidade": "kg",
+   "valor": 5869,
+   "nome_original": "BIFE DE PATINHO (55,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,050Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Bacon",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 0.32,
+   "unidade": "kg",
+   "valor": 1725,
+   "nome_original": "BACON MINI (53,90 O KG)",
+   "marca": "Mini",
+   "tamanho": "",
+   "qtd_original": "0,320Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 2.0,
+   "unidade": "kg",
+   "valor": 3980,
+   "nome_original": "PEITO DE FRANGO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "2Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.162,
+   "unidade": "kg",
+   "valor": 6960,
+   "nome_original": "CARNE MOIDA (59,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,162Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Patinho (bife)",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.018,
+   "unidade": "kg",
+   "valor": 5589,
+   "nome_original": "BIFE DE PATINHO (54,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,018Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 4.0,
+   "unidade": "kg",
+   "valor": 4796,
+   "nome_original": "SOBRECOXA DE FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "4Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1687,
+   "nome_original": "PEITO DE FRANGO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Guardanapo",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 429,
+   "nome_original": "GUARDANAPO",
+   "marca": "",
+   "tamanho": "30 folhas",
+   "qtd_original": "30",
+   "obs": ""
+  },
+  {
+   "produto": "Guardanapo",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 389,
+   "nome_original": "GUARDANAPO",
+   "marca": "",
+   "tamanho": "50 folhas",
+   "qtd_original": "50",
+   "obs": ""
+  },
+  {
+   "produto": "Raffaello",
+   "mercado": "Zaffari",
+   "data": "2026-08-16",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2190,
+   "nome_original": "CAIXA BOMBOM RAFFAELO 90G",
+   "marca": "Caixa",
+   "tamanho": "90 g",
+   "qtd_original": "90G",
+   "obs": ""
+  },
+  {
+   "produto": "Sagu",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.4,
+   "unidade": "kg",
+   "valor": 729,
+   "nome_original": "SAGU",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "400G",
+   "obs": ""
+  },
+  {
+   "produto": "Bombom",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1199,
+   "nome_original": "BOMBOM LACTA",
+   "marca": "Lacta",
+   "tamanho": "250 g",
+   "qtd_original": "0,250KG",
+   "obs": ""
+  },
+  {
+   "produto": "Cereal",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1149,
+   "nome_original": "CEREAL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Kinder Bueno",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1398,
+   "nome_original": "KINDER BUENO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Torta Marta Rocha",
+   "mercado": "Andreazza",
+   "data": "2026-08-08",
+   "qtd": 0.394,
+   "unidade": "kg",
+   "valor": 2634,
+   "nome_original": "TORTA MARTA ROCHA (66,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,394KG",
+   "obs": ""
+  },
+  {
+   "produto": "Bombom",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 2598,
+   "nome_original": "BOMBOM NESTLE",
+   "marca": "Nestlé",
+   "tamanho": "",
+   "qtd_original": "2 Caixas",
+   "obs": ""
+  },
+  {
+   "produto": "Banana caturra",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1098,
+   "nome_original": "BANANA CATURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 1.094,
+   "unidade": "kg",
+   "valor": 1049,
+   "nome_original": "BANANA PRADA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,094KG",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 1.042,
+   "unidade": "kg",
+   "valor": 999,
+   "nome_original": "BANANA PRADA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,042KG",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Zaffari",
+   "data": "2026-07-27",
+   "qtd": 0.8,
+   "unidade": "kg",
+   "valor": 849,
+   "nome_original": "BANANA PRADA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,800KG",
+   "obs": ""
+  },
+  {
+   "produto": "Mamão",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.575,
+   "unidade": "kg",
+   "valor": 1100,
+   "nome_original": "MAMAO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,575Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Feijão",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 399,
+   "nome_original": "FEIJAO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Feijão",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 644,
+   "nome_original": "FEIJAO 1KG",
+   "marca": "",
+   "tamanho": "1 kg",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Pipoca",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 798,
+   "nome_original": "PIPOCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-08-16",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "BATATA PALHA TUTTI 140G",
+   "marca": "Tutti",
+   "tamanho": "140 g",
+   "qtd_original": "140G",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-08-16",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 698,
+   "nome_original": "BATATA PALHA TUTTI 100G",
+   "marca": "Tutti",
+   "tamanho": "100 g",
+   "qtd_original": "100G",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.508,
+   "unidade": "kg",
+   "valor": 2890,
+   "nome_original": "QUEIJO MUSSARELA FATIADO (56,90 O KG)",
+   "marca": "Fatiado",
+   "tamanho": "",
+   "qtd_original": "0.508KG",
+   "obs": ""
+  },
+  {
+   "produto": "Óleo de soja",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 749,
+   "nome_original": "OLEO",
+   "marca": "",
+   "tamanho": "900 ml",
+   "qtd_original": "900ML",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1399,
+   "nome_original": "OVOS BAMPI",
+   "marca": "Bampi",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo ralado",
+   "mercado": "Itália",
+   "data": "2026-08-15",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 2071,
+   "nome_original": "QUEIJO MUSSARELA RALADO",
+   "marca": "Mussarela",
+   "tamanho": "",
+   "qtd_original": "0,500KG",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo ralado",
+   "mercado": "Itália",
+   "data": "2026-07-24",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 1710,
+   "nome_original": "QUEIJO RALADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,500KG",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1399,
+   "nome_original": "OVOS BRANCO",
+   "marca": "Brancos",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Nata",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1099,
+   "nome_original": "NATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Peito de peru",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 0.1,
+   "unidade": "kg",
+   "valor": 619,
+   "nome_original": "PEITO DE PERU",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,100KG",
+   "obs": ""
+  },
+  {
+   "produto": "Salame",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 0.1,
+   "unidade": "kg",
+   "valor": 420,
+   "nome_original": "SALAME",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,100KG",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 60.0,
+   "unidade": "un",
+   "valor": 3897,
+   "nome_original": "OVOS BAMPI",
+   "marca": "Bampi",
+   "tamanho": "",
+   "qtd_original": "60",
+   "obs": ""
+  },
+  {
+   "produto": "Arroz branco",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 5.0,
+   "unidade": "kg",
+   "valor": 2998,
+   "nome_original": "ARROZ TIO JOAO",
+   "marca": "Tio João",
+   "tamanho": "",
+   "qtd_original": "5Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Óleo de soja",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 685,
+   "nome_original": "OLEO",
+   "marca": "",
+   "tamanho": "900 ml",
+   "qtd_original": "900ml",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 849,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 0.196,
+   "unidade": "kg",
+   "valor": 1174,
+   "nome_original": "QUEIJO MUSSARELA (59 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,196Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1196,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Farinha de trigo",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 429,
+   "nome_original": "FARINHA DE TRIGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 4990,
+   "nome_original": "QUEIJO MUSSARELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1158,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 3.0,
+   "unidade": "un",
+   "valor": 897,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "3",
+   "obs": ""
+  },
+  {
+   "produto": "Doce de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1549,
+   "nome_original": "DOCE DE LEITE",
+   "marca": "",
+   "tamanho": "1 kg",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Fermento",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "FERMENTO ROYAL",
+   "marca": "Royal",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1799,
+   "nome_original": "REQUEIJAO",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "BATATA PALHA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 699,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 699,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Nata",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1099,
+   "nome_original": "NATA (200G)",
+   "marca": "",
+   "tamanho": "200 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Sal moído",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 165,
+   "nome_original": "SAL MOIDO (1KG)",
+   "marca": "",
+   "tamanho": "1 kg",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate italiano",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.035,
+   "unidade": "kg",
+   "valor": 1159,
+   "nome_original": "TOMATE ITALIANO (10,99 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1.035KG",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 399,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1 Pc",
+   "obs": ""
+  },
+  {
+   "produto": "Alface",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 389,
+   "nome_original": "ALFACE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Batata branca",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.97,
+   "unidade": "kg",
+   "valor": 435,
+   "nome_original": "BATATA BRANCA (4,49 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0.970KG",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.495,
+   "unidade": "kg",
+   "valor": 346,
+   "nome_original": "CEBOLA (6,99 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0.495KG",
+   "obs": ""
+  },
+  {
+   "produto": "Alho",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 0.055,
+   "unidade": "kg",
+   "valor": 164,
+   "nome_original": "ALHO (29,99 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,055KG",
+   "obs": ""
+  },
+  {
+   "produto": "Alface",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 399,
+   "nome_original": "ALFACE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate longa vida",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 2.298,
+   "unidade": "kg",
+   "valor": 1827,
+   "nome_original": "TOMATE LONGA VIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,298KG",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate longa vida",
+   "mercado": "Zaffari",
+   "data": "2026-07-27",
+   "qtd": 1.698,
+   "unidade": "kg",
+   "valor": 1167,
+   "nome_original": "TOMATE LONGA VIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,698KG",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate longa vida",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.31,
+   "unidade": "kg",
+   "valor": 522,
+   "nome_original": "TOMATE LONGA VIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,310Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Batata branca",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.4,
+   "unidade": "kg",
+   "valor": 698,
+   "nome_original": "BATATA BRANCA (4,99 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.135,
+   "unidade": "kg",
+   "valor": 861,
+   "nome_original": "CEBOLA (7,59 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,135Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Alho",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 0.126,
+   "unidade": "kg",
+   "valor": 377,
+   "nome_original": "ALHO (29,99 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,126Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate italiano",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 0.615,
+   "unidade": "kg",
+   "valor": 491,
+   "nome_original": "TOMATE SALADETTE",
+   "marca": "Saladete",
+   "tamanho": "",
+   "qtd_original": "0,615Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cogumelo",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1798,
+   "nome_original": "COGUMELO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 2.0,
+   "unidade": "kg",
+   "valor": 998,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cenoura",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 399,
+   "nome_original": "CENORA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cogumelo",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 779,
+   "nome_original": "COGUMELO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 6.0,
+   "unidade": "un",
+   "valor": 3294,
+   "nome_original": "LEITE LONGA VIDA",
+   "marca": "Longa vida",
+   "tamanho": "",
+   "qtd_original": "6",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 3.0,
+   "unidade": "un",
+   "valor": 594,
+   "nome_original": "LEITE PIRACANJUBA (1,98 CADA)",
+   "marca": "Piracanjuba",
+   "tamanho": "",
+   "qtd_original": "3",
+   "obs": ""
+  },
+  {
+   "produto": "Amaciante",
+   "mercado": "Andreazza",
+   "data": "2026-08-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1699,
+   "nome_original": "AMACIANTE GIRANDO SOL",
+   "marca": "Girando Sol",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Água sanitária",
+   "mercado": "Zaffari",
+   "data": "2026-07-29",
+   "qtd": 3.0,
+   "unidade": "un",
+   "valor": 2097,
+   "nome_original": "AGUA SANITARIA QBOA (6,99 CADA)",
+   "marca": "Qboa",
+   "tamanho": "",
+   "qtd_original": "3",
+   "obs": ""
+  },
+  {
+   "produto": "Lava-roupas",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 2290,
+   "nome_original": "LAVA ROUPA SPLENDO 2L",
+   "marca": "Splendo",
+   "tamanho": "2 L",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Amaciante",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "L",
+   "valor": 1690,
+   "nome_original": "AMACIANTE SPLENDO 1L",
+   "marca": "Splendo",
+   "tamanho": "1 L",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Desinfetante",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 878,
+   "nome_original": "DESINFETANTE PINHO SOL",
+   "marca": "Pinho Sol",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Detergente",
+   "mercado": "Andreazza",
+   "data": "2026-07-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2098,
+   "nome_original": "DETERGENTE GRANDE",
+   "marca": "Grande",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Amaciante",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 3996,
+   "nome_original": "AMACIANTE SPLENDO 1L",
+   "marca": "Splendo",
+   "tamanho": "1 L",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Lava-roupas em pó",
+   "mercado": "Zaffari",
+   "data": "2026-07-22",
+   "qtd": 2.4,
+   "unidade": "kg",
+   "valor": 1890,
+   "nome_original": "LAVA ROUPA PÓ SPLENDO 2.4KG",
+   "marca": "Splendo",
+   "tamanho": "2,4 kg",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Capeletti",
+   "mercado": "Itália",
+   "data": "2026-07-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2595,
+   "nome_original": "CAPELETTI",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Massa espaguete",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 389,
+   "nome_original": "MASSA ESPAGUETE",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500KG",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 40.0,
+   "unidade": "un",
+   "valor": 4380,
+   "nome_original": "OVOS BRANCOS",
+   "marca": "Brancos",
+   "tamanho": "",
+   "qtd_original": "40",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de queijo",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 872,
+   "nome_original": "RISOLE DE QUEIJO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Itália",
+   "data": "2026-07-24",
+   "qtd": 5.0,
+   "unidade": "un",
+   "valor": 477,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-07-29",
+   "qtd": 0.33,
+   "unidade": "kg",
+   "valor": 558,
+   "nome_original": "PAO CACETINHO (16,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,330KG",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-08",
+   "qtd": 0.272,
+   "unidade": "kg",
+   "valor": 326,
+   "nome_original": "PAO CACETINHO (11,90 O KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,272KG",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-08-08",
+   "qtd": 0.376,
+   "unidade": "kg",
+   "valor": 635,
+   "nome_original": "PAO CACETINHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,376KG",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Itália",
+   "data": "2026-07-22",
+   "qtd": 6.0,
+   "unidade": "un",
+   "valor": 540,
+   "nome_original": "PAO CACETINHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "6",
+   "obs": "Ano constava como 2028 no PDF; 2026 confirmado."
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Via Atacadista",
+   "data": "2026-08-01",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 600,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Condicionador",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2890,
+   "nome_original": "CONDICIONADOR ELSEVE (400ML)",
+   "marca": "Elseve",
+   "tamanho": "400 ml",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 1188,
+   "nome_original": "AGUA MINERAL C/ GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola Zero",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 2.4,
+   "unidade": "L",
+   "valor": 2388,
+   "nome_original": "COCA COLA S/ ACUCAR (200ML)",
+   "marca": "",
+   "tamanho": "200 ml",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Itália",
+   "data": "2026-08-31",
+   "qtd": 1.1,
+   "unidade": "kg",
+   "valor": 5353,
+   "nome_original": "CARNE MOIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Itália",
+   "data": "2026-08-31",
+   "qtd": 2.0,
+   "unidade": "kg",
+   "valor": 5996,
+   "nome_original": "FILE DE FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 0.54,
+   "unidade": "kg",
+   "valor": 2158,
+   "nome_original": "CARNE MOIDA (39,98KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,540Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1529,
+   "nome_original": "SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 2.0,
+   "unidade": "kg",
+   "valor": 4396,
+   "nome_original": "FILE DE FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Patinho (bife)",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 0.268,
+   "unidade": "kg",
+   "valor": 1525,
+   "nome_original": "BIFE PATINHO PEDACO",
+   "marca": "Pedaço",
+   "tamanho": "",
+   "qtd_original": "0,268Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Palha de aço",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 409,
+   "nome_original": "BOMBRIL",
+   "marca": "Bombril",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Esponja de louça",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 619,
+   "nome_original": "ESPONJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Banana",
+   "mercado": "Itália",
+   "data": "2026-08-31",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 999,
+   "nome_original": "BANANA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1 cacho",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Andreazza",
+   "data": "2026-08-20",
+   "qtd": 1.11,
+   "unidade": "kg",
+   "valor": 997,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,110Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 0.905,
+   "unidade": "kg",
+   "valor": 813,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,905Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Arroz branco",
+   "mercado": "Itália",
+   "data": "2026-08-31",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 990,
+   "nome_original": "ARROZ",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Pipoca",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "PIPOCA",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo ralado",
+   "mercado": "Itália",
+   "data": "2026-08-31",
+   "qtd": null,
+   "unidade": "un",
+   "valor": 1843,
+   "nome_original": "QUEIJO RALADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "-",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Zaffari",
+   "data": "2026-08-22",
+   "qtd": 0.492,
+   "unidade": "kg",
+   "valor": 2258,
+   "nome_original": "QUEIJO MUSSARELA (45,90KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,492Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 569,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Caldo",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 299,
+   "nome_original": "CALDO QUINOR",
+   "marca": "Quinor",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Molho de tomate",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2219,
+   "nome_original": "MOLHO DE TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1669,
+   "nome_original": "REQUEIJÃO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 748,
+   "nome_original": "BATATA PALHA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 728,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Peito de peru",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 0.11,
+   "unidade": "kg",
+   "valor": 846,
+   "nome_original": "PEITO DE PERU",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,110Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Mortadela",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 0.2,
+   "unidade": "kg",
+   "valor": 778,
+   "nome_original": "MORTADELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,200Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 0.492,
+   "unidade": "kg",
+   "valor": 2652,
+   "nome_original": "QUEIJO MUSSARELA (53,90KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,492Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Noz-moscada",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 689,
+   "nome_original": "NOZ NOSCADA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 739,
+   "nome_original": "REQUEIJÃO",
+   "marca": "",
+   "tamanho": "200 g",
+   "qtd_original": "0,200Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Fermento",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 569,
+   "nome_original": "FERMENTO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 498,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 896,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Cenoura",
+   "mercado": "Andreazza",
+   "data": "2026-08-26",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 399,
+   "nome_original": "CENOURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Milho verde",
+   "mercado": "Andreazza",
+   "data": "2026-08-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 345,
+   "nome_original": "MILHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Alho",
+   "mercado": "Zaffari",
+   "data": "2026-08-22",
+   "qtd": 0.064,
+   "unidade": "kg",
+   "valor": 191,
+   "nome_original": "ALHO (29,90KG)",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,064Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Zaffari",
+   "data": "2026-08-22",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 398,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Repolho",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 0.413,
+   "unidade": "kg",
+   "valor": 241,
+   "nome_original": "REPOLHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,413Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate longa vida",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 1.86,
+   "unidade": "kg",
+   "valor": 1300,
+   "nome_original": "TOMATE LONGA VIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,860Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 0.89,
+   "unidade": "kg",
+   "valor": 622,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,890Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Moranga",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 2.95,
+   "unidade": "kg",
+   "valor": 882,
+   "nome_original": "MORANGA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,950Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Andreazza",
+   "data": "2026-08-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 247,
+   "nome_original": "LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Andreazza",
+   "data": "2026-08-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "LEITE SANTA CLARA",
+   "marca": "Santa Clara",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 5988,
+   "nome_original": "LEITE SANTA CLARA",
+   "marca": "Santa Clara",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Lava-roupas",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 3.0,
+   "unidade": "L",
+   "valor": 2998,
+   "nome_original": "LAVA ROUPA GIRANDO SOL",
+   "marca": "Girando Sol",
+   "tamanho": "",
+   "qtd_original": "3L",
+   "obs": ""
+  },
+  {
+   "produto": "Massa espaguete",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 329,
+   "nome_original": "MASSA ESPAGUETE (400G)",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-08-26",
+   "qtd": 40.0,
+   "unidade": "un",
+   "valor": 1998,
+   "nome_original": "OVOS BAMPI",
+   "marca": "Bampi",
+   "tamanho": "",
+   "qtd_original": "40",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-08-20",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1399,
+   "nome_original": "OVOS BAMPI",
+   "marca": "Bampi",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-08-22",
+   "qtd": 60.0,
+   "unidade": "un",
+   "valor": 4197,
+   "nome_original": "OVOS BAMPI",
+   "marca": "Bampi",
+   "tamanho": "",
+   "qtd_original": "60",
+   "obs": ""
+  },
+  {
+   "produto": "Grostoli",
+   "mercado": "Zaffari",
+   "data": "2026-08-22",
+   "qtd": 0.192,
+   "unidade": "kg",
+   "valor": 612,
+   "nome_original": "GROSTOLI",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,192Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Itália",
+   "data": "2026-08-31",
+   "qtd": 5.0,
+   "unidade": "un",
+   "valor": 469,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-08-22",
+   "qtd": 0.326,
+   "unidade": "kg",
+   "valor": 551,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,326Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-08-28",
+   "qtd": 0.306,
+   "unidade": "kg",
+   "valor": 517,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,306Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Raffaello",
+   "mercado": "Itália",
+   "data": "2026-09-03",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1250,
+   "nome_original": "RAFFAELO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Itália",
+   "data": "2026-09-03",
+   "qtd": 5.0,
+   "unidade": "un",
+   "valor": 466,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5",
+   "obs": ""
+  },
+  {
+   "produto": "Banana",
+   "mercado": "Itália",
+   "data": "2026-09-03",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 848,
+   "nome_original": "BANANA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de queijo",
+   "mercado": "Zaffari",
+   "data": "2026-09-04",
+   "qtd": 3.0,
+   "unidade": "un",
+   "valor": 2333,
+   "nome_original": "RISOLI QUEIJO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "3",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de frango",
+   "mercado": "Zaffari",
+   "data": "2026-09-04",
+   "qtd": 3.0,
+   "unidade": "un",
+   "valor": 2689,
+   "nome_original": "RISOLI FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "3",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-09-04",
+   "qtd": 5.0,
+   "unidade": "un",
+   "valor": 329,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5",
+   "obs": ""
+  },
+  {
+   "produto": "Massa espaguete",
+   "mercado": "Itália",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 690,
+   "nome_original": "MASSA ESPAGUETE (400G)",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Itália",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 3722,
+   "nome_original": "PEITO DE FRANGO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Banana",
+   "mercado": "Itália",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 404,
+   "nome_original": "BANANA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Itália",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 247,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 2198,
+   "nome_original": "RAÇÃO CACHORRO MONELO",
+   "marca": "Monelo",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "BATATA PALHA",
+   "marca": "",
+   "tamanho": "140 g",
+   "qtd_original": "140g",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 698,
+   "nome_original": "BATATA PALHA",
+   "marca": "",
+   "tamanho": "100 g",
+   "qtd_original": "100g",
+   "obs": ""
+  },
+  {
+   "produto": "Aveia em flocos",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 0.17,
+   "unidade": "kg",
+   "valor": 398,
+   "nome_original": "AVEIA DE FLOCOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "170g",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1395,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "500g",
+   "obs": ""
+  },
+  {
+   "produto": "Fermento",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 569,
+   "nome_original": "FERMENTO",
+   "marca": "",
+   "tamanho": "100 g",
+   "qtd_original": "100g",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Zaffari",
+   "data": "2026-09-07",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 5748,
+   "nome_original": "LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 4990,
+   "nome_original": "QUEIJO MUSSARELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1599,
+   "nome_original": "FILE DE FRANGO SADIA",
+   "marca": "Sadia",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1299,
+   "nome_original": "SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1599,
+   "nome_original": "FILE DE FRANGO SADIA",
+   "marca": "Sadia",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1599,
+   "nome_original": "FILE DE FRANGO SADIA",
+   "marca": "Sadia",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1599,
+   "nome_original": "FILE DE FRANGO SADIA",
+   "marca": "Sadia",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Salsichão",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.61,
+   "unidade": "kg",
+   "valor": 1519,
+   "nome_original": "SALCHICHAO BORUSSIA",
+   "marca": "Borússia",
+   "tamanho": "",
+   "qtd_original": "0,610Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Bacon",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.388,
+   "unidade": "kg",
+   "valor": 2091,
+   "nome_original": "BACON SANTA CLARA",
+   "marca": "Santa Clara",
+   "tamanho": "",
+   "qtd_original": "0,388Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.088,
+   "unidade": "kg",
+   "valor": 6517,
+   "nome_original": "CARNE MOIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,088Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Paleta bovina",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 2.322,
+   "unidade": "kg",
+   "valor": 8568,
+   "nome_original": "PALETA BOVINA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,322Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1299,
+   "nome_original": "OVOS AVIMOR",
+   "marca": "Avimor",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1299,
+   "nome_original": "SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1149,
+   "nome_original": "SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1299,
+   "nome_original": "OVOS AVIMOR",
+   "marca": "Avimor",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1249,
+   "nome_original": "SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Arroz branco",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 5.0,
+   "unidade": "kg",
+   "valor": 2199,
+   "nome_original": "ARROZ BRANCO REI ARTHUR",
+   "marca": "Rei Arthur",
+   "tamanho": "",
+   "qtd_original": "5Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Água sanitária",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 5.0,
+   "unidade": "L",
+   "valor": 1795,
+   "nome_original": "AGUA SANITARIA YPE",
+   "marca": "Ypê",
+   "tamanho": "",
+   "qtd_original": "5L",
+   "obs": ""
+  },
+  {
+   "produto": "Detergente",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 7.0,
+   "unidade": "L",
+   "valor": 2785,
+   "nome_original": "DETERGENTE YPE",
+   "marca": "Ypê",
+   "tamanho": "",
+   "qtd_original": "7L",
+   "obs": ""
+  },
+  {
+   "produto": "Lava-roupas",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2499,
+   "nome_original": "LAVA ROUPA AQUAFAST",
+   "marca": "Aquafast",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Amaciante",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 5.0,
+   "unidade": "L",
+   "valor": 1799,
+   "nome_original": "AMACIANTE AQUAFAST",
+   "marca": "Aquafast",
+   "tamanho": "",
+   "qtd_original": "5L",
+   "obs": ""
+  },
+  {
+   "produto": "Álcool líquido",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 790,
+   "nome_original": "ALCOOL LIQUIDO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Limpador perfumado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1349,
+   "nome_original": "LIMPADOR AQUAFAST PERFUM",
+   "marca": "Aquafast",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate paulista",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.915,
+   "unidade": "kg",
+   "valor": 913,
+   "nome_original": "TOMATE PAULISTA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,915Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Batata branca",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.87,
+   "unidade": "kg",
+   "valor": 782,
+   "nome_original": "BATATA INGLESA BRANCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,870Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE TIROL",
+   "marca": "Tirol",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE TIROL",
+   "marca": "Tirol",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.845,
+   "unidade": "kg",
+   "valor": 1474,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,845Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Desinfetante",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.5,
+   "unidade": "L",
+   "valor": 359,
+   "nome_original": "DESINFETANTE YPE",
+   "marca": "Ypê",
+   "tamanho": "",
+   "qtd_original": "0,500L",
+   "obs": ""
+  },
+  {
+   "produto": "Pipoca",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 439,
+   "nome_original": "PIPOCA YOKI",
+   "marca": "Yoki",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Feijão preto",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 749,
+   "nome_original": "FEIJAO PRETO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Vinagre de álcool",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 399,
+   "nome_original": "VINAGRE ALCOOL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Massa espaguete",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 399,
+   "nome_original": "MASSA ESPAGUETE (500G)",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pasta de dente",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2599,
+   "nome_original": "PASTA DENTAL COLGATE 220G",
+   "marca": "Colgate",
+   "tamanho": "220 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pasta de dente",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2549,
+   "nome_original": "PASTA DENTAL COLGATE 220G",
+   "marca": "Colgate",
+   "tamanho": "220 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE TIROL",
+   "marca": "Tirol",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 579,
+   "nome_original": "LEITE CONDENSADO ITALAC (395G)",
+   "marca": "Italac",
+   "tamanho": "395 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 579,
+   "nome_original": "LEITE CONDENSADO ITALAC (395G)",
+   "marca": "Italac",
+   "tamanho": "395 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Farinha de trigo",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 5.0,
+   "unidade": "kg",
+   "valor": 1499,
+   "nome_original": "FARINHA DE TRIGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Papel higiênico",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 40.0,
+   "unidade": "un",
+   "valor": 3990,
+   "nome_original": "PAPEL HIGIENICO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "40",
+   "obs": ""
+  },
+  {
+   "produto": "Lâmina de barbear",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2399,
+   "nome_original": "GILETTE NAY",
+   "marca": "Gillette (Nay)",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Doce de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "MUMU",
+   "marca": "Mumu",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Banana caturra",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 2.11,
+   "unidade": "kg",
+   "valor": 1264,
+   "nome_original": "BANANA CATURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,110Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Óleo de soja",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 739,
+   "nome_original": "OLEO SOJA COAMO",
+   "marca": "Coamo",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Vinagre de maçã",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 649,
+   "nome_original": "VINAGRE ROSANI MAÇA",
+   "marca": "Rosani",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Cenoura",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.625,
+   "unidade": "kg",
+   "valor": 562,
+   "nome_original": "CENOURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,625Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Alho triturado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 649,
+   "nome_original": "ALHO NOBRE TRITURADO",
+   "marca": "Nobre",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1799,
+   "nome_original": "REQUEIJAO",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Nata",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "NATA SANTA CLARA",
+   "marca": "Santa Clara",
+   "tamanho": "300 g",
+   "qtd_original": "0,300Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Molho de tomate",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1399,
+   "nome_original": "MOLHO DE TOMATE GRANDE",
+   "marca": "Grande",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Desodorante masculino",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1990,
+   "nome_original": "DESODORANTE MASCULINO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Sabonete líquido",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 2399,
+   "nome_original": "SABONETE LIQUIDO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2L",
+   "obs": ""
+  },
+  {
+   "produto": "Guardanapo",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 429,
+   "nome_original": "GUARDANAPO",
+   "marca": "",
+   "tamanho": "30 folhas",
+   "qtd_original": "30",
+   "obs": ""
+  },
+  {
+   "produto": "Filtro de café",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 549,
+   "nome_original": "FILTRO DE CAFÉ",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Inseticida (refil)",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1499,
+   "nome_original": "INSET MAT INSET REFIL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Refrigerante Sprite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.3,
+   "unidade": "L",
+   "valor": 389,
+   "nome_original": "REFRI SPRITE LATA",
+   "marca": "Lata",
+   "tamanho": "300 ml",
+   "qtd_original": "0,300L",
+   "obs": ""
+  },
+  {
+   "produto": "Refrigerante Sprite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 0.3,
+   "unidade": "L",
+   "valor": 389,
+   "nome_original": "REFRI SPRITE LATA",
+   "marca": "Lata",
+   "tamanho": "300 ml",
+   "qtd_original": "0,300L",
+   "obs": ""
+  },
+  {
+   "produto": "Fertilizante",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1399,
+   "nome_original": "FERTILIZANTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Casca de pinus (orquídea)",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1499,
+   "nome_original": "CASCA PINUS ORQUIDEA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Bombom",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 5490,
+   "nome_original": "BOMBOM LACTA BRANCO",
+   "marca": "Lacta branco",
+   "tamanho": "1 kg",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Terra turfa",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1499,
+   "nome_original": "TERRA TURFA GARDEN",
+   "marca": "Garden",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Terra turfa",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1499,
+   "nome_original": "TERRA TURFA GARDEN",
+   "marca": "Garden",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Fertilizante",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-05",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1199,
+   "nome_original": "FERTILIZANTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Andreazza",
+   "data": "2026-09-16",
+   "qtd": 2.135,
+   "unidade": "kg",
+   "valor": 847,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,135Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-09-16",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 995,
+   "nome_original": "OVO NATUROVOS",
+   "marca": "Naturovos",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-09-16",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 995,
+   "nome_original": "OVO NATUROVOS",
+   "marca": "Naturovos",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-09-16",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 995,
+   "nome_original": "OVO NATUROVOS",
+   "marca": "Naturovos",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Grostoli",
+   "mercado": "Andreazza",
+   "data": "2026-09-16",
+   "qtd": 0.305,
+   "unidade": "kg",
+   "valor": 1067,
+   "nome_original": "GROSTOLI",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,305Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Laranja",
+   "mercado": "Andreazza",
+   "data": "2026-09-16",
+   "qtd": 1.45,
+   "unidade": "kg",
+   "valor": 432,
+   "nome_original": "LARANJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,450Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo parmesão",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1359,
+   "nome_original": "QUEIJO PARMESSAO RALADO (100G)",
+   "marca": "Ralado",
+   "tamanho": "100 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 1049,
+   "nome_original": "COCA COLA 2L",
+   "marca": "",
+   "tamanho": "2 L",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Coxa e sobrecoxa de frango",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 0.448,
+   "unidade": "kg",
+   "valor": 402,
+   "nome_original": "COXA E SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,448Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Coxa e sobrecoxa de frango",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 0.566,
+   "unidade": "kg",
+   "valor": 508,
+   "nome_original": "COXA E SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,566Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Coxa e sobrecoxa de frango",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 0.535,
+   "unidade": "kg",
+   "valor": 480,
+   "nome_original": "COXA E SOBRECOXA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,535Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate longa vida",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 1.656,
+   "unidade": "kg",
+   "valor": 2416,
+   "nome_original": "TOMATE LONGA VIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,656Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 2.278,
+   "unidade": "kg",
+   "valor": 2048,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2.278Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 398,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tortéi",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 3980,
+   "nome_original": "TORTEI",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Massa de tomate",
+   "mercado": "Zaffari",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1498,
+   "nome_original": "MASSA DE TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2498,
+   "nome_original": "RACAO CACHORRO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 0.32,
+   "unidade": "kg",
+   "valor": 541,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,320Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Bombom",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1990,
+   "nome_original": "CAIXA BOMBOM",
+   "marca": "Caixa",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de queijo",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 0.12,
+   "unidade": "kg",
+   "valor": 791,
+   "nome_original": "RISSOLE QUEIJO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,120Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de frango",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 0.256,
+   "unidade": "kg",
+   "valor": 1687,
+   "nome_original": "RISSOLE FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,256Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1196,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Condicionador",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 4298,
+   "nome_original": "CONDICIONADOR ELSEVE (400ML)",
+   "marca": "Elseve",
+   "tamanho": "400 ml",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Fermento",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 569,
+   "nome_original": "FERMENTO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Zaffari",
+   "data": "2026-09-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 598,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Itália",
+   "data": "2026-10-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 925,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Itália",
+   "data": "2026-10-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 799,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Itália",
+   "data": "2026-10-15",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 685,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Suco em pó",
+   "mercado": "Zaffari",
+   "data": "2026-10-04",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 378,
+   "nome_original": "SUCO MARACUJA PÓ",
+   "marca": "Maracujá",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-10-04",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 1198,
+   "nome_original": "BATATA PALHA (100G)",
+   "marca": "",
+   "tamanho": "100 g",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Zaffari",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "BATATA PALHA (140G)",
+   "marca": "",
+   "tamanho": "140 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Essência de baunilha",
+   "mercado": "Zaffari",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1248,
+   "nome_original": "ESSENCIA BAUNILHA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Zaffari",
+   "data": "2026-10-04",
+   "qtd": 0.782,
+   "unidade": "kg",
+   "valor": 703,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,782Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1799,
+   "nome_original": "REQUEIJAO (400G)",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 14.0,
+   "unidade": "kg",
+   "valor": 23786,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "14Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Leite desnatado",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 6588,
+   "nome_original": "LEITE DESNATADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 828,
+   "nome_original": "AGUA COM GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 2.4,
+   "unidade": "L",
+   "valor": 2268,
+   "nome_original": "COCA COLA (200ML)",
+   "marca": "",
+   "tamanho": "200 ml",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.225,
+   "unidade": "kg",
+   "valor": 1223,
+   "nome_original": "TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,225Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 5490,
+   "nome_original": "QUEIJO MUSSARELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cenoura",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 0.5,
+   "unidade": "kg",
+   "valor": 499,
+   "nome_original": "CENOURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Esponja de louça",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 849,
+   "nome_original": "ESPONJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Margarina",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "MARGARINA QUALY",
+   "marca": "Qualy",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Açúcar cristal",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 390,
+   "nome_original": "ACUCAR CRYSTAL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Alho triturado",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 649,
+   "nome_original": "ALHO TRITURADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Café",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2399,
+   "nome_original": "CAFE",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Feijão",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 849,
+   "nome_original": "FEIJAO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Leite integral",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 549,
+   "nome_original": "LEITE INTEGRAL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite integral",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 549,
+   "nome_original": "LEITE INTEGRAL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Arroz branco",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 5.0,
+   "unidade": "kg",
+   "valor": 2149,
+   "nome_original": "ARROZ BRANCO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Lava-roupas",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 5.0,
+   "unidade": "L",
+   "valor": 4290,
+   "nome_original": "LAVA ROUPAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5L",
+   "obs": ""
+  },
+  {
+   "produto": "Amaciante",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 5.0,
+   "unidade": "L",
+   "valor": 1890,
+   "nome_original": "AMACIANTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5L",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1299,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1299,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1299,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Tempero verde",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 499,
+   "nome_original": "TEMPERO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Laranja",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 0.32,
+   "unidade": "kg",
+   "valor": 128,
+   "nome_original": "LARANJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,320Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Doce de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "MUMU",
+   "marca": "Mumu",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Doce de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "MUMU",
+   "marca": "Mumu",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 459,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 459,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Fermento",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "FERMENTO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 639,
+   "nome_original": "LEITE CONDESADO (395G)",
+   "marca": "",
+   "tamanho": "395 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 639,
+   "nome_original": "LEITE CONDESADO (395G)",
+   "marca": "",
+   "tamanho": "395 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 639,
+   "nome_original": "LEITE CONDESADO (395G)",
+   "marca": "",
+   "tamanho": "395 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Guardanapo",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 429,
+   "nome_original": "GUARDANAPO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Óleo de soja",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 779,
+   "nome_original": "OLEO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Farinha de trigo",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 5.0,
+   "unidade": "kg",
+   "valor": 1579,
+   "nome_original": "FARINHA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Massa espaguete",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 319,
+   "nome_original": "MASSA ESPAGUETE",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Papel alumínio",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1349,
+   "nome_original": "PAPEL ALUMINIO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Iogurte",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1699,
+   "nome_original": "IOGURTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.556,
+   "unidade": "kg",
+   "valor": 9320,
+   "nome_original": "CARNE MOIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,556Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tira-manchas",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1849,
+   "nome_original": "TIRA MANCHAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Esponja de carro",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1799,
+   "nome_original": "ESPONJA CARRO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Via Atacadista",
+   "data": "2026-10-04",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Itália",
+   "data": "2026-10-08",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1350,
+   "nome_original": "RAÇÃO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-10-02",
+   "qtd": 0.278,
+   "unidade": "kg",
+   "valor": 470,
+   "nome_original": "PAO CACETINHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,278Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Zaffari",
+   "data": "2026-10-02",
+   "qtd": 1.994,
+   "unidade": "kg",
+   "valor": 1912,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,994Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de queijo",
+   "mercado": "Zaffari",
+   "data": "2026-10-02",
+   "qtd": 0.382,
+   "unidade": "kg",
+   "valor": 2517,
+   "nome_original": "RISSOLE QUEIJO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,382Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Risole de frango",
+   "mercado": "Zaffari",
+   "data": "2026-10-02",
+   "qtd": 0.392,
+   "unidade": "kg",
+   "valor": 2583,
+   "nome_original": "RISSOLE FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,392Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Água sem gás",
+   "mercado": "Zaffari",
+   "data": "2026-10-02",
+   "qtd": 10.0,
+   "unidade": "L",
+   "valor": 1438,
+   "nome_original": "AGUA S/ GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "10L",
+   "obs": ""
+  },
+  {
+   "produto": "Vela de 7 dias",
+   "mercado": "Zaffari",
+   "data": "2026-10-01",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 3580,
+   "nome_original": "VELA DE 7 DIAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Água sem gás",
+   "mercado": "Zaffari",
+   "data": "2026-10-03",
+   "qtd": 10.0,
+   "unidade": "L",
+   "valor": 1438,
+   "nome_original": "AGUA S/ GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "10L",
+   "obs": ""
+  },
+  {
+   "produto": "Escova de dentes",
+   "mercado": "Zaffari",
+   "data": "2026-10-03",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 569,
+   "nome_original": "ESCOVA DENTAL",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-10-03",
+   "qtd": 0.264,
+   "unidade": "kg",
+   "valor": 446,
+   "nome_original": "PAO CACETINHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,264Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-10-03",
+   "qtd": 0.268,
+   "unidade": "kg",
+   "valor": 453,
+   "nome_original": "PAO CACETINHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,268Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Bala",
+   "mercado": "Zaffari",
+   "data": "2026-10-03",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "BALA HALLS",
+   "marca": "Halls",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Filtro de café",
+   "mercado": "Carrefour",
+   "data": "2026-10-10",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 599,
+   "nome_original": "FILTRO DE PAPEL",
+   "marca": "Papel",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pilha",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2990,
+   "nome_original": "PILHA DURACELL",
+   "marca": "Duracell",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Nesquik",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1898,
+   "nome_original": "NESQUIK",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chiclete",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 390,
+   "nome_original": "TRIDENT",
+   "marca": "Trident",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 878,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 578,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Filtro de café",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 598,
+   "nome_original": "FILTRO DE PAPEL",
+   "marca": "Papel",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Molho tarê",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1098,
+   "nome_original": "MOLHO TARE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Cream cheese",
+   "mercado": "Zaffari",
+   "data": "2026-10-12",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2498,
+   "nome_original": "CREAM CHESSE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Couve",
+   "mercado": "Zaffari",
+   "data": "2026-10-11",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 599,
+   "nome_original": "COUVE VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Vela de 7 dias",
+   "mercado": "Zaffari",
+   "data": "2026-10-11",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1790,
+   "nome_original": "VELA DE 7 DIAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Zaffari",
+   "data": "2026-10-11",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1990,
+   "nome_original": "RAÇÃO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo parmesão",
+   "mercado": "Zaffari",
+   "data": "2026-10-11",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1359,
+   "nome_original": "QUEIJO PARMESSAO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Massa de tomate",
+   "mercado": "Zaffari",
+   "data": "2026-10-11",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1498,
+   "nome_original": "MASSA DE TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Zaffari",
+   "data": "2026-10-10",
+   "qtd": 24.0,
+   "unidade": "un",
+   "valor": 2376,
+   "nome_original": "AGUA MINERAL C/ GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "24",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Zaffari",
+   "data": "2026-10-10",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Zaffari",
+   "data": "2026-10-10",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Zaffari",
+   "data": "2026-10-10",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 899,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 0.254,
+   "unidade": "kg",
+   "valor": 429,
+   "nome_original": "PAO CACETINHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,254Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Massa de tomate",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1498,
+   "nome_original": "MASSA DE TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ração de cachorro",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2498,
+   "nome_original": "RAÇÃO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Geleia de morango",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1790,
+   "nome_original": "GELEIA DE MORANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Merengue",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 890,
+   "nome_original": "MERENGUE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Condicionador",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 4350,
+   "nome_original": "CONDICIONADOR ELSEVE",
+   "marca": "Elseve",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Sorvete",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "L",
+   "valor": 2990,
+   "nome_original": "SORVETE DE MORANGO",
+   "marca": "Morango",
+   "tamanho": "",
+   "qtd_original": "1L",
+   "obs": ""
+  },
+  {
+   "produto": "Nata",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 979,
+   "nome_original": "NATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.202,
+   "unidade": "kg",
+   "valor": 1153,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,202Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Vela de 7 dias",
+   "mercado": "Zaffari",
+   "data": "2026-09-24",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1990,
+   "nome_original": "VELA DE 7 DIAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 30.0,
+   "unidade": "un",
+   "valor": 3580,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "30",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.316,
+   "unidade": "kg",
+   "valor": 1262,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,316Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Café",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2578,
+   "nome_original": "CAFE BOM JESUS",
+   "marca": "Bom Jesus",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite desnatado",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 515,
+   "nome_original": "LEITE DESNATADO",
+   "marca": "",
+   "tamanho": "1 L",
+   "qtd_original": "1L",
+   "obs": ""
+  },
+  {
+   "produto": "Leite desnatado",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 515,
+   "nome_original": "LEITE DESNATADO",
+   "marca": "",
+   "tamanho": "1 L",
+   "qtd_original": "1L",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola Zero",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 2.0,
+   "unidade": "L",
+   "valor": 1049,
+   "nome_original": "COCA COLA S/ AÇUCAR",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2L",
+   "obs": ""
+  },
+  {
+   "produto": "Óleo de soja",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 769,
+   "nome_original": "OLEO DE SOJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Açúcar refinado",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 429,
+   "nome_original": "AÇUCAR REFINADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Batata branca",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 0.534,
+   "unidade": "kg",
+   "valor": 475,
+   "nome_original": "BATATA BRANCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,534Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 698,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "500 g",
+   "qtd_original": "0,500Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Bombom",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1960,
+   "nome_original": "BOMBOM LACTA",
+   "marca": "Lacta",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 289,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Zaffari",
+   "data": "2026-09-26",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 479,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Garrafa térmica",
+   "mercado": "Zaffari",
+   "data": "2026-09-27",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 7980,
+   "nome_original": "GARRAFA TERMICA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": "Produto/categoria precisam ser identificados"
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Zaffari",
+   "data": "2026-09-27",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1490,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1990,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1990,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1687,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Margarina",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "MARGARINA QUALY",
+   "marca": "Qualy",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1889,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1889,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Filé de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1889,
+   "nome_original": "FILE DE PEITO",
+   "marca": "Peito",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1399,
+   "nome_original": "SOBRECOXA FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1399,
+   "nome_original": "SOBRECOXA FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1399,
+   "nome_original": "SOBRECOXA FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 4990,
+   "nome_original": "QUEIJO MUSSARELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Carne moída",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.56,
+   "unidade": "kg",
+   "valor": 6224,
+   "nome_original": "CARNE MOIDA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,560Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Sobrecoxa de frango",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 1349,
+   "nome_original": "SOBRECOXA FRANGO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1KG",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 529,
+   "nome_original": "LEITE DALIA",
+   "marca": "Dália",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 529,
+   "nome_original": "LEITE DALIA",
+   "marca": "Dália",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 529,
+   "nome_original": "LEITE DALIA",
+   "marca": "Dália",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 529,
+   "nome_original": "LEITE DALIA",
+   "marca": "Dália",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Chocolate",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 599,
+   "nome_original": "CHOCOLATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1799,
+   "nome_original": "REQUEIJAO (400G)",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 579,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Leite condensado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 579,
+   "nome_original": "LEITE CONDENSADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Amaciante",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 5.0,
+   "unidade": "L",
+   "valor": 1599,
+   "nome_original": "AMACIANTE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5L",
+   "obs": ""
+  },
+  {
+   "produto": "Batata palha",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1579,
+   "nome_original": "BATATA PALHA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Alho triturado",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 998,
+   "nome_original": "ALHO TRITURADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Lava-roupas",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 5.0,
+   "unidade": "L",
+   "valor": 2890,
+   "nome_original": "LAVA ROUPAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "5L",
+   "obs": ""
+  },
+  {
+   "produto": "Milho verde",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 399,
+   "nome_original": "MILHO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Milho verde",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 399,
+   "nome_original": "MILHO VERDE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Creme de leite",
+   "mercado": "Via Atacadista",
+   "data": "2026-09-19",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 269,
+   "nome_original": "CREME DE LEITE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Banana caturra",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 2.455,
+   "unidade": "kg",
+   "valor": 1176,
+   "nome_original": "BANANA CATURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2,455Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate italiano",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 0.84,
+   "unidade": "kg",
+   "valor": 1679,
+   "nome_original": "TOMATE ITALIANO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,840Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cenoura",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 0.58,
+   "unidade": "kg",
+   "valor": 348,
+   "nome_original": "CENOURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,580Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 1.09,
+   "unidade": "kg",
+   "valor": 1089,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,090Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Batata branca",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 1.015,
+   "unidade": "kg",
+   "valor": 495,
+   "nome_original": "BATATA BRANCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,015Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 60.0,
+   "unidade": "un",
+   "valor": 3588,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "60",
+   "obs": ""
+  },
+  {
+   "produto": "Alface",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 2.0,
+   "unidade": "un",
+   "valor": 598,
+   "nome_original": "ALFACE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "2",
+   "obs": ""
+  },
+  {
+   "produto": "Vela de 7 dias",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 2698,
+   "nome_original": "VELA 7 DIAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Alho",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 0.115,
+   "unidade": "kg",
+   "valor": 344,
+   "nome_original": "ALHO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,115Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Andreazza",
+   "data": "2026-10-21",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 1068,
+   "nome_original": "AGUA COM GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Multi",
+   "data": "2026-10-20",
+   "qtd": 0.15,
+   "unidade": "kg",
+   "valor": 834,
+   "nome_original": "QUEIJO MUSSARELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,150Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Multi",
+   "data": "2026-10-20",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 990,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.32,
+   "unidade": "kg",
+   "valor": 479,
+   "nome_original": "PAO FRANCES",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,320Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Ovos",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 20.0,
+   "unidade": "un",
+   "valor": 1199,
+   "nome_original": "OVOS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "20",
+   "obs": ""
+  },
+  {
+   "produto": "Miojo",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 289,
+   "nome_original": "MIOJO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Laranja",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.26,
+   "unidade": "kg",
+   "valor": 121,
+   "nome_original": "LARANJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,260Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Molho de tomate",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1799,
+   "nome_original": "MOLHO DE TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Cebola",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.9,
+   "unidade": "kg",
+   "valor": 989,
+   "nome_original": "CEBOLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,900Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Pão de forma integral",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 699,
+   "nome_original": "PAO INTEGRAL FORMA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Doce de leite",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1129,
+   "nome_original": "MUMU",
+   "marca": "Mumu",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Coca-Cola",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.5,
+   "unidade": "L",
+   "valor": 889,
+   "nome_original": "COCA COLA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,5L",
+   "obs": ""
+  },
+  {
+   "produto": "Óleo de soja",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 695,
+   "nome_original": "OLEO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Presunto",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.348,
+   "unidade": "kg",
+   "valor": 692,
+   "nome_original": "PRESUNTO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,348Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Queijo mussarela",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.272,
+   "unidade": "kg",
+   "valor": 1493,
+   "nome_original": "QUEIJO MUSSARELA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,272Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Açúcar refinado",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "kg",
+   "valor": 399,
+   "nome_original": "ACUCAR REFINADO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Batata branca",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.165,
+   "unidade": "kg",
+   "valor": 907,
+   "nome_original": "BATATA BRANCA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,165Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Requeijão",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 1049,
+   "nome_original": "REQUEIJAO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Cenoura",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.76,
+   "unidade": "kg",
+   "valor": 592,
+   "nome_original": "CENOURA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,760Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Tomate",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.485,
+   "unidade": "kg",
+   "valor": 2077,
+   "nome_original": "TOMATE",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,485Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Laranja",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 0.9,
+   "unidade": "kg",
+   "valor": 449,
+   "nome_original": "LARANJA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "0,900Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Banana prata",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.745,
+   "unidade": "kg",
+   "valor": 1219,
+   "nome_original": "BANANA PRATA",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1,745Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Miojo",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 289,
+   "nome_original": "MIOJO",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "1",
+   "obs": ""
+  },
+  {
+   "produto": "Tapioca",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 1.0,
+   "unidade": "un",
+   "valor": 569,
+   "nome_original": "TAPIOCA",
+   "marca": "",
+   "tamanho": "400 g",
+   "qtd_original": "0,400Kg",
+   "obs": ""
+  },
+  {
+   "produto": "Água com gás",
+   "mercado": "Andreazza",
+   "data": "2026-10-20",
+   "qtd": 12.0,
+   "unidade": "un",
+   "valor": 948,
+   "nome_original": "AGUA COM GAS",
+   "marca": "",
+   "tamanho": "",
+   "qtd_original": "12",
+   "obs": ""
+  }
+ ],
+ "lista": [
+  {
+   "produto": "Condicionador",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Escova de dentes",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Água com gás",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": 24.0
+  },
+  {
+   "produto": "Água sem gás",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Coca-Cola",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Coca-Cola Zero",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Leite desnatado",
+   "incluir": 1,
+   "estoque": 1.0,
+   "qtd": 12.0
+  },
+  {
+   "produto": "Leite integral",
+   "incluir": 1,
+   "estoque": 1.0,
+   "qtd": null
+  },
+  {
+   "produto": "Ração de cachorro",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Café",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": 1.0
+  },
+  {
+   "produto": "Carne moída",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Filé de frango",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Esponja de louça",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Filtro de café",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Guardanapo",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Garrafa térmica",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Bala",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Bombom",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Chocolate",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Merengue",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Sorvete",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Chiclete",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Banana prata",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Laranja",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Arroz branco",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Feijão",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Açúcar cristal",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Açúcar refinado",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Cream cheese",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Creme de leite",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Fermento",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": 1.0
+  },
+  {
+   "produto": "Geleia de morango",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Iogurte",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Leite condensado",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": 6.0
+  },
+  {
+   "produto": "Margarina",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Massa de tomate",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Doce de leite",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Nata",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Óleo de soja",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": 1.0
+  },
+  {
+   "produto": "Queijo mussarela",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Queijo parmesão",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Requeijão",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Tapioca",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Alho triturado",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Batata branca",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Cebola",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Cenoura",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Couve",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Tempero verde",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Tomate",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Amaciante",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Esponja de carro",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Lava-roupas",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Tira-manchas",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Massa espaguete",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Batata palha",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Essência de baunilha",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Farinha de trigo",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Molho tarê",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Nesquik",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Papel alumínio",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Pilha",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Suco em pó",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Vela de 7 dias",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Ovos",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Risole de frango",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Risole de queijo",
+   "incluir": 0,
+   "estoque": null,
+   "qtd": null
+  },
+  {
+   "produto": "Pão francês (cacetinho)",
+   "incluir": 1,
+   "estoque": null,
+   "qtd": 1.064
+  }
+ ],
+ "suposicoes": [
+  {
+   "produto": "Pão francês (cacetinho)",
+   "nomes": [
+    "PAO CACETINHO",
+    "PAO FRANCES"
+   ],
+   "motivo": "Cacetinho é o nome gaúcho do pão francês."
+  },
+  {
+   "produto": "Escova de dentes",
+   "nomes": [
+    "ESCOVA"
+   ],
+   "motivo": "\"ESCOVA\" (4 unidades, categoria Banheiro) foi tratada como escova de dentes."
+  },
+  {
+   "produto": "Farinha de trigo",
+   "nomes": [
+    "FARINHA"
+   ],
+   "motivo": "\"FARINHA\" de 5 kg foi tratada como farinha de trigo."
+  },
+  {
+   "produto": "Arroz branco",
+   "nomes": [
+    "ARROZ",
+    "ARROZ TIO JOAO"
+   ],
+   "motivo": "Arroz sem tipo informado foi tratado como branco."
+  },
+  {
+   "produto": "Milho verde",
+   "nomes": [
+    "MILHO"
+   ],
+   "motivo": "\"MILHO\" foi tratado como milho verde."
+  },
+  {
+   "produto": "Filtro de café",
+   "nomes": [
+    "FILTRO DE PAPEL"
+   ],
+   "motivo": "Filtro de papel foi tratado como filtro de café."
+  },
+  {
+   "produto": "Queijo ralado",
+   "nomes": [
+    "QUEIJO MUSSARELA RALADO"
+   ],
+   "motivo": "Mussarela ralada ficou junto do queijo ralado."
+  },
+  {
+   "produto": "Tomate italiano",
+   "nomes": [
+    "TOMATE SALADETTE"
+   ],
+   "motivo": "Saladete foi tratado como tomate italiano."
+  },
+  {
+   "produto": "Ração de cachorro",
+   "nomes": [
+    "RAÇÃO MUSA",
+    "RAÇÃO CACHORRO MONELO"
+   ],
+   "motivo": "Todas as rações viraram um produto só (Musa e Monelo ficaram como tipo)."
+  }
+ ],
+ "duvidas": [
+  [
+   "Feijão",
+   "Feijão preto"
+  ],
+  [
+   "Água mineral",
+   "Água com gás"
+  ],
+  [
+   "Banana",
+   "Banana prata"
+  ],
+  [
+   "Leite",
+   "Leite integral"
+  ],
+  [
+   "Tomate",
+   "Tomate longa vida"
+  ]
+ ],
+ "config": {
+  "orcamento": 250000,
+  "dia_inicio": 20
+ }
+}
